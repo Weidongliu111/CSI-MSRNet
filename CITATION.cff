@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the associated manuscript."
+title: "CSI-MSRNet reference implementation"
+type: software
+authors:
+  - family-names: Xu
+    given-names: Hui
+  - family-names: Yao
+    given-names: Deng-ju
+  - family-names: Liu
+    given-names: Wei-dong
+  - family-names: Li
+    given-names: Lu
+  - family-names: Lin
+    given-names: Ma
+  - family-names: Jiang
+    given-names: Chao
+version: 1.0.0
+date-released: 2026-08-31
+license: MIT
